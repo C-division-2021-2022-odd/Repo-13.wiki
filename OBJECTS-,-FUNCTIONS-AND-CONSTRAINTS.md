@@ -4,7 +4,7 @@
 |----|---------|-------|---------|--------|-----------|
 |1|How should the machine be ?|It should be automatic and easy to use.|yes|
 |2|what should be the dimensions?|2/2/2 feet|||yes|
-|3|where the machine is getting used?|It should be used in house.|yes|
+|3|where the machine is getting used?|It should be used in house.|||yes|
 |4|what should be the cost of the machine?|less then Rs.5500/-.|||yes|
 |5|How should the machine run?|any source of energy.|yes|
 |6|What should be the size of the seed?|Diameter of 4mm.|||yes|
