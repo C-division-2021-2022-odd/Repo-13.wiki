@@ -1,8 +1,6 @@
 # OBJECTIVES
 *  It should be automatic and easy to use.
 *  Any source of energy.
-*  Solar energy. 
-*  Cone shaped container.
 *  Portable.
 *  Iron or steel.
 *  LED lighting system.
