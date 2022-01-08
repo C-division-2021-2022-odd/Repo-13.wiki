@@ -1,2 +1,0 @@
-|Sl.no|Project/ideas|Functions/work|Components|Mechanisms/principle|Link/cite|Team member roll num & name|
-|-----|--------------|--------------|----------|--------------------|---------|---------------------------|
