@@ -12,6 +12,4 @@
  |||      lowering water level|
  
 
-|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
-|--------|-------|-------|-------|-------|
-|DIGGING HOLE|
+![Screenshot (8)](https://user-images.githubusercontent.com/96572610/149096938-9298e9f6-6624-48d9-a8ee-16e2abc6d298.png)
