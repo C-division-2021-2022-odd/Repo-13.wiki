@@ -54,3 +54,10 @@
 # function clustering
 
  
+![](https://user-images.githubusercontent.com/96572610/149281461-655deb90-c132-42d3-b025-05ab99e53207.png)
+
+![](https://user-images.githubusercontent.com/96572610/149282056-9c24377b-f386-4b94-9717-2ad1f8959b9c.png)
+
+![](https://user-images.githubusercontent.com/96572610/149282193-68ace27a-45ef-47c2-b854-e78b6bddbb3f.png)
+
+![](https://user-images.githubusercontent.com/96572610/149282345-2c0d8312-78e3-49a0-9f2d-f63c918a9111.png)
