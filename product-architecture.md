@@ -65,3 +65,15 @@
 
 |![](https://user-images.githubusercontent.com/96572610/149282345-2c0d8312-78e3-49a0-9f2d-f63c918a9111.png)|
 |----------------------------------------------------------------------------------------------------------|
+
+LIST OF SUB SYSTEMS
+Dig soil
+sow seed
+water the seed
+indication
+
+
+||dig hole|sow seed|water seed|indication|
+|data||yes||yes|
+|spatial|yes |yes|yes||
+|material|yes|yes|yes|yes|
