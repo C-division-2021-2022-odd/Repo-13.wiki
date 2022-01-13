@@ -14,8 +14,6 @@
 
   Design 3
 
-  ![](https://user-images.githubusercontent.com/76849503/106384691-280b5980-63f2-11eb-9fb2-c8ecc3863a21.jpg)
-
   Design 4
 
   
