@@ -67,19 +67,32 @@
 |----------------------------------------------------------------------------------------------------------|
 
 LIST OF SUB SYSTEMS
-Dig soil
-sow seed
-water the seed
-indication
+* Dig soil
+* sow seed
+* water the seed
+* indication
 
 
-| |dig hole|sow seed|water seed|indication|
-|-|--------|--------|----------|----------|
-|data||yes||yes|
-|spatial|yes |yes|yes||
-|material|yes|yes|yes|yes|
+|dig hole |sow seed|water seed|indication|
+|---------|--------|--------|------------|
+|spatial|yes|yes|yes|
+|material|yes|-|-|
+|data|-|-|-|
 
+|sow seed|water seed|indication|dig hole|
+|--------|----------|----------|--------|
+|spatial|-|-|yes|
+|material|yes|yes|yes|
+|data|yes|-|-|
 
-design selection
+|water seed|indication|dig hole|sow seed|
+|----------|----------|--------|--------|
+|spatial|yes|-|yes|
+|material|yes|-|yes|
+|data|yes|-|-|
 
-![](https://user-images.githubusercontent.com/76849503/106384670-1629b680-63f2-11eb-92b3-f629aa8aace4.jpg)
+|indication|dig hole |sow seed|water seed|
+|----------|---------|--------|----------|
+|spatial|-|-|yes|
+|material|-|yes|yes|
+|data|-|-|yes|
