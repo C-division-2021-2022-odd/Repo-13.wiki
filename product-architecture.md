@@ -48,4 +48,9 @@
 ||use of standard parts|some parts are not easily replacable|
 ||cost|3|in this we have given stress to standard parts|
 ||asthetic|-2|because of we have to make it feasible under our budget so look is not good|
+
+
+
+# function clustering
+
  
