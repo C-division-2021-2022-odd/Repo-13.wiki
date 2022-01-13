@@ -73,7 +73,13 @@ water the seed
 indication
 
 
-||dig hole|sow seed|water seed|indication|
+| |dig hole|sow seed|water seed|indication|
+|-|--------|--------|----------|----------|
 |data||yes||yes|
 |spatial|yes |yes|yes||
 |material|yes|yes|yes|yes|
+
+
+design selection
+
+![](https://user-images.githubusercontent.com/76849503/106384670-1629b680-63f2-11eb-92b3-f629aa8aace4.jpg)
