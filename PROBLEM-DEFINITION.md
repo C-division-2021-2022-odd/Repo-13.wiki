@@ -1,6 +1,6 @@
 # OBJECTIVES
 *  It should be automatic and easy to use.
-*  Any source of energy.
+* 
 *  Portable.
 
 PROBLEM DEFINITION 1.1 :
@@ -9,7 +9,7 @@ The seed sowing bot should be automatic and easy to use and it must run on any e
 # FUNCTIONS
 * Covering seed with soil after sowing. 
 * watering seeds.
-* Controlled by remote.
+* sowing seed.
 
 PROBLEM DEFINITION 1.2:
 The bot must cover the seed with soil after sowing and it also contain container to store water and  must water the seeds and it must be controlled by remote . 
