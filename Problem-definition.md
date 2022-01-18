@@ -11,7 +11,7 @@
 |7|Do you want the machine to dig the soil?|Dig about 5 cm.|||yes|
 |8|Do you want any extra feature?|Cover the seed with soil after sowing.||yes|
 |9|what should be the capacity of the container?|100 grams|||yes|
-|10|Do you want to shift the machine from place to place?|Portable|yes|
+|10|Do you want to shift the machine from place to place|Portable|yes|
 |11|How you want to use the machine?|Controlled by remote.||yes|
 |12|Do you want irrigation facility?|Watering the seed.||yes|
 |13|Do you want indication system?|alerting after empty of seed and  storage|Yes|
@@ -27,7 +27,7 @@
 * I r sensors
 
 PROBLEM DEFINITION 1.1 :
-The seed sowing bot should be automatic and easy to use and it must run on any energy source and it must be able to move from one place to another that is it must be portable. 
+The seed sowing bot should be automatic and easy to use and it must be able to move from one place to another that is it must be portable. 
 
 # FUNCTIONS
 * Covering seed with soil after sowing. 
@@ -35,7 +35,7 @@ The seed sowing bot should be automatic and easy to use and it must run on any e
 * sowing seed.
 
 PROBLEM DEFINITION 1.2:
-The bot must cover the seed with soil after sowing and it also contain container to store water and  must water the seeds and it must be controlled by remote . 
+The bot must cover the seed with soil after sowing and it also contain container to store water and  must water the seeds  . 
 
 # CONSTRAINTS 
 * Dimensions 2*2*2.
