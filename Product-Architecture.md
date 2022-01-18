@@ -52,11 +52,7 @@
 
 
 # function clustering
-![](https://user-images.githubusercontent.com/96572610/149871229-f97a745a-147e-4117-9d63-adeae2e5d297.png)
- 
-
-
-
+![](https://user-images.githubusercontent.com/96572610/149876043-507593a4-94da-4ba8-b102-e9d6cecab67c.jpg)
 
 LIST OF SUB SYSTEMS
 * Dig soil
