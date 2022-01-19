@@ -10,6 +10,6 @@
  |||Watering seed|
  |3|Indication|lowering seed level|
  |||      lowering water level|
- 
 
-![Screenshot (8)](https://user-images.githubusercontent.com/96572610/149096938-9298e9f6-6624-48d9-a8ee-16e2abc6d298.png)
+
+ ![](https://user-images.githubusercontent.com/96572610/150160781-39bdb30f-80aa-46c6-b2d7-5f5b95af96f2.jpg)
