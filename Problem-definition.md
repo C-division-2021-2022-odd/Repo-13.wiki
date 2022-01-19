@@ -16,7 +16,7 @@
 |12|Do you want irrigation facility?|Watering the seed.||yes|
 |13|Do you want indication system?|alerting after empty of seed and  storage|Yes|
 |14|do you need obstacle detector?|IR sensor|yes|||
-|
+
 
 
 
@@ -49,6 +49,6 @@ PROBLEM DEFINITION 1.3:
  The bot dimension of the bot must be 2*2*2 and it must be used for home farming and the cost be less than 5500/- and the diameter of the seed must be 4mm and it must dig the soil,dig about 5cm and the capacity should be 100 grams.
      
 # PROBLEM DEFINITION
-  The machine should be easy to use and automatic and  and it must be portable. The cost of machine should be less than Rs.5500/- and  the diameter of 
-  the seed must be 4mm and the container must have the capacity of 100 gram and it must dig the soil about 5cm.The machine must cover the seed with soil 
-  after sowing and it must water the seeds and it must detect the obstacles.  
+ Design a Machine which is easy to use and automatic and it must be portable. The cost of machine should be less than Rs.5500/- and  the diameter  
+ of the seed must not exceed 4mm and the container must have the capacity of 100 gram and it must dig the soil about 2 to 3cm.The machine must cover the 
+ seed with soil after sowing and it must water the seeds and it must detect the obstacles and change the direction of movement.  
