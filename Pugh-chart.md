@@ -66,22 +66,22 @@ LIST OF SUB SYSTEMS
 |---------|--------|--------|------------|
 |spatial|yes|yes|yes|
 |material|yes|-|-|
-|data|-|-|-|
+|data|-|-|yes|
 
 |sow seed|water seed|indication|dig hole|
 |--------|----------|----------|--------|
-|spatial|-|-|yes|
-|material|yes|yes|yes|
-|data|yes|-|-|
+|spatial|yes|yes|yes|
+|material|yes||yes|
+|data|-|yes|-|
 
 |water seed|indication|dig hole|sow seed|
 |----------|----------|--------|--------|
-|spatial|yes|-|yes|
+|spatial|yes|yes|yes|
 |material|yes|-|yes|
 |data|yes|-|-|
 
 |indication|dig hole |sow seed|water seed|
 |----------|---------|--------|----------|
-|spatial|-|-|yes|
+|spatial|yes|yes|yes|
 |material|-|yes|yes|
 |data|-|yes|yes|
