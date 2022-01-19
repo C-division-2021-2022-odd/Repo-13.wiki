@@ -1,8 +1,8 @@
 # TEAM INFORMATION
 |NAME|	ADDRESS|USN|
 |----|---------|---|
-|PAVAN|	BETAGERI| |
-|SANDESH|	ANKOLA|01fe21bcv055|
-|SAPTHAMI|	GANGAVATHI||
-|SNEHA|	SHAHAPUR||
+|Pavan|	Betageri| |
+|Sandesh|	Ankola|01fe21bcv055|
+|Sapthami|	Gangavathi||
+|Sneha|	Shahpur||
 
