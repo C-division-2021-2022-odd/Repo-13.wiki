@@ -1,5 +1,4 @@
-Welcome to the Repo-13 wiki!
-
+# TEAM INFORMATION
 |NAME|	ADDRESS|USN|
 |----|---------|---|
 |PAVAN|	BETAGERI| |
