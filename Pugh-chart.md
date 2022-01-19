@@ -60,6 +60,7 @@ LIST OF SUB SYSTEMS
 * water the seed
 * indication
 
+# Interaction of subsystems
 
 |dig hole |sow seed|water seed|indication|
 |---------|--------|--------|------------|
@@ -83,4 +84,4 @@ LIST OF SUB SYSTEMS
 |----------|---------|--------|----------|
 |spatial|-|-|yes|
 |material|-|yes|yes|
-|data|-|-|yes|
+|data|-|yes|yes|
