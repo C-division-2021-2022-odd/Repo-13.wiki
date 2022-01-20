@@ -65,19 +65,19 @@ LIST OF SUB SYSTEMS
 |dig hole |sow seed|water seed|indication|
 |---------|--------|--------|------------|
 |spatial|yes|yes|yes|
-|material|yes|-|-|
+|material|yes|yes|-|
 |data|-|-|yes|
 
 |sow seed|water seed|indication|dig hole|
 |--------|----------|----------|--------|
 |spatial|yes|yes|yes|
-|material|yes||yes|
+|material|yes|-|yes|
 |data|-|yes|-|
 
 |water seed|indication|dig hole|sow seed|
 |----------|----------|--------|--------|
 |spatial|yes|yes|yes|
-|material|yes|-|yes|
+|material|yes|-yesyes|
 |data|yes|-|-|
 
 |indication|dig hole |sow seed|water seed|
