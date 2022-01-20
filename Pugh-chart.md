@@ -87,3 +87,5 @@ LIST OF SUB SYSTEMS
 |data|-|yes|yes|
 
   # selected design
+
+![](https://user-images.githubusercontent.com/96572610/150297674-a45ca7fd-3bda-403e-a7b1-f8efd084c766.jpg)
