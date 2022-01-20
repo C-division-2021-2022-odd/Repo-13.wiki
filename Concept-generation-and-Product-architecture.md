@@ -71,4 +71,16 @@
   
  design 1
  
- ![](https://user-images.githubusercontent.com/96572610/150281799-f103307c-6a42-4b0c-9964-57470f7d884b.jpg)
+![](https://user-images.githubusercontent.com/96572610/150297617-317b379d-9e40-4288-aabf-f21b391c10cd.jpg)
+
+ design 2
+
+![](https://user-images.githubusercontent.com/96572610/150297674-a45ca7fd-3bda-403e-a7b1-f8efd084c766.jpg)
+
+design 3
+
+![](https://user-images.githubusercontent.com/96572610/150298599-f3a5565c-17f6-4641-848f-61a9a35043b0.jpg)
+
+design 4
+
+![](https://user-images.githubusercontent.com/96572610/150298770-44ed4355-40e1-4920-bdc5-c130be1f21df.jpg)
