@@ -1,6 +1,6 @@
 # Flow chart
 
-
+![](https://user-images.githubusercontent.com/96572610/150833402-ac5cf684-2f77-4140-b12c-0a501b430978.jpg)
 
 # Bill of materials
 
