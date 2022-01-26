@@ -6,20 +6,20 @@
 
 Electronic componets
 
-|Slno|Parts|Material|Quantity|Price required| 
-|----|-----|--------|--------|--------------|
-|1|Micro controller| arduino mega 2560|1|1200|
-|2|DC Motor|-|3|300|
-|3|IR sensor|-|1|30|
-|4|Relay module|-|1|70|
+|Slno|Parts|Material|Quantity|Description|Price required| 
+|----|-----|--------|--------|-----------|--------------|
+|1|Micro controller|-|1|Arduino mega 2560|1200|
+|2|DC Motor|-|3|60 and 30 rpm|300|
+|3|IR sensor|-|1|-|30|
+|4|Relay module|-|1|-|70|
 
 Other components
 
-|Slno|Parts|Materials|Quantity|Price required|
-|----|-----|---------|--------|--------------|
-|1|screw/bolts|-|6 to 8|200|
-|2|Sheet|stainless steel|-|200|
-|3|wheels|iron|3|250|
-|4|motor clamp|steel|1|150|
-|5|rod|metal|1|300|
-|6|box container|steel|2|200|
+|Slno|Parts|Materials|Quantity|Description|Price required|
+|----|-----|---------|--------|-----------|--------------|
+|1|screw/bolts|stainless steel|6 to 8|-|200|
+|2|Sheet|stainless steel|-|10 to 20 m|200|
+|3|wheels|iron|3|diameter of 5cm|250|
+|4|motor clamp|steel|1|l type |150|
+|5|rod|metal|1|5to 10 m|300|
+|6|box container|steel|2|1*1m|200|
