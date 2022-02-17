@@ -1,6 +1,4 @@
-# Flow chart
 
-![](https://user-images.githubusercontent.com/96572610/150833402-ac5cf684-2f77-4140-b12c-0a501b430978.jpg)
 
 # Bill of materials
 
@@ -23,3 +21,19 @@ Other components
 |4|motor clamp|steel|1|l type |Rs.150/-|
 |5|rod|metal|1|5to 10 m|Rs.300/-|
 |6|box container|steel|2|1*1m|Rs.200/-|
+
+## CIRCUIT DIAGRAM
+Movement
+![](https://user-images.githubusercontent.com/96572610/154417427-39a9baaf-7e5f-430d-a955-2340743d3bdc.png)
+
+DRILLING
+![](https://user-images.githubusercontent.com/96572610/154417666-2cc87db7-8d4b-42fe-8fba-4c7d34afbe24.png)
+
+Base
+![](https://user-images.githubusercontent.com/96572610/154417872-7f19e097-a9b3-4590-a241-5082b3735e05.png)
+
+Seed dispensing unit
+![](https://user-images.githubusercontent.com/96572610/154418024-6445dd11-44ab-418c-b63d-b7189f4e828e.png)
+
+covering soil
+![](https://user-images.githubusercontent.com/96572610/154418625-3d8ca75a-1cef-4fc5-af2b-c09da188ec81.png)
