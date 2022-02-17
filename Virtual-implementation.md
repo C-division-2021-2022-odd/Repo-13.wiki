@@ -23,17 +23,17 @@ Other components
 |6|box container|steel|2|1*1m|Rs.200/-|
 
 ## CIRCUIT DIAGRAM
-Movement
+* Movement
 ![](https://user-images.githubusercontent.com/96572610/154417427-39a9baaf-7e5f-430d-a955-2340743d3bdc.png)
 
-DRILLING
+* DRILLING
 ![](https://user-images.githubusercontent.com/96572610/154417666-2cc87db7-8d4b-42fe-8fba-4c7d34afbe24.png)
 
-Base
+* Base
 ![](https://user-images.githubusercontent.com/96572610/154417872-7f19e097-a9b3-4590-a241-5082b3735e05.png)
 
-Seed dispensing unit
+* Seed dispensing unit
 ![](https://user-images.githubusercontent.com/96572610/154418024-6445dd11-44ab-418c-b63d-b7189f4e828e.png)
 
-covering soil
+* covering soil
 ![](https://user-images.githubusercontent.com/96572610/154418625-3d8ca75a-1cef-4fc5-af2b-c09da188ec81.png)
