@@ -23,7 +23,7 @@ Other components
 |6|box container|steel|2|1*1m|Rs.200/-|
 
 ## CIRCUIT DIAGRAM
-* Movement
+   * Movement
 ![](https://user-images.githubusercontent.com/96572610/154417427-39a9baaf-7e5f-430d-a955-2340743d3bdc.png)
 
    * DRILLING
