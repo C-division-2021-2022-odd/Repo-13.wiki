@@ -23,13 +23,13 @@ Other components
 |6|box container|steel|2|1*1m|Rs.200/-|
 
 ## CIRCUIT DIAGRAM
-   * Movement
+ 1*  Movement
 ![](https://user-images.githubusercontent.com/96572610/154417427-39a9baaf-7e5f-430d-a955-2340743d3bdc.png)
 
-   * DRILLING
+  2 * DRILLING
 ![](https://user-images.githubusercontent.com/96572610/154417666-2cc87db7-8d4b-42fe-8fba-4c7d34afbe24.png)
 
-* watering
+3 * watering
  ![](https://user-images.githubusercontent.com/76803549/113763555-6d703e00-9737-11eb-8a6a-ad7a657a92ee.jpeg)
 
    * Base
