@@ -35,5 +35,5 @@ Other components
    * Seed dispensing unit
 ![](https://user-images.githubusercontent.com/96572610/154418024-6445dd11-44ab-418c-b63d-b7189f4e828e.png)
 
-  * covering soil
+      * covering soil
 ![](https://user-images.githubusercontent.com/96572610/154418625-3d8ca75a-1cef-4fc5-af2b-c09da188ec81.png)
