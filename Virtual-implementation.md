@@ -29,6 +29,9 @@ Other components
    * DRILLING
 ![](https://user-images.githubusercontent.com/96572610/154417666-2cc87db7-8d4b-42fe-8fba-4c7d34afbe24.png)
 
+* watering
+ ![](https://user-images.githubusercontent.com/76803549/113763555-6d703e00-9737-11eb-8a6a-ad7a657a92ee.jpeg)
+
    * Base
 ![](https://user-images.githubusercontent.com/96572610/154417872-7f19e097-a9b3-4590-a241-5082b3735e05.png)
 
