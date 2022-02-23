@@ -1,9 +1,6 @@
-     # Flow chart                        
- ![](https://user-images.githubusercontent.com/96572610/155381895-15708e51-2de7-46d0-b425-a8e6c6ede9cd.png)
-
-                                 ![](https://user-images.githubusercontent.com/96572610/155381938-905ff550-3420-4a8f-a125-833437d4b900.png)
-
-                                 ![](https://user-images.githubusercontent.com/96572610/155382019-b9f0cb3a-a9c1-4fa5-9e17-e286628398f0.png)
+ # Flow chart   
+## sowing unit,## watering unit,## indication unit                    
+ ![](https://user-images.githubusercontent.com/96572610/155381895-15708e51-2de7-46d0-b425-a8e6c6ede9cd.png)![](https://user-images.githubusercontent.com/96572610/155381938-905ff550-3420-4a8f-a125-833437d4b900.png)![](https://user-images.githubusercontent.com/96572610/155382019-b9f0cb3a-a9c1-4fa5-9e17-e286628398f0.png)
 
 # Bill of materials
 
